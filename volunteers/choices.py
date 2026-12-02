@@ -132,4 +132,5 @@ DISCOVERY_CHANNEL = (
   ("Indicação de mulher acolhida","Indicação de mulher acolhida"),
   ("Evento, palestra ou curso","Evento, palestra ou curso"),
   ("Universidade ou escola","Universidade ou escola"),
+  ("Indicação de uma multiplicadora","Indicação de uma multiplicadora"),
   ("Outro","Outro"))
